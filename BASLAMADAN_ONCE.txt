@@ -1,0 +1,15 @@
+ÖDEV 2 TESLİM PAKETİ — KULLANIM
+
+Bu paket aşağıdaki dosyaları içerir:
+- odevler/odev-02/sorgular.sql : 5 filo sorusu için SQL taslakları
+- README-veri-modeli-ekle.md : ana README.md içindeki "Veri Modeli" başlığına eklenmek üzere ERD, normalizasyon ve JOIN soruları
+- odevler/odev-02/rapor.md : tek sayfalık rapor taslağı
+
+ÖNEMLİ:
+1. Bu dosyaları kendi GitHub deponun ilgili konumlarına kopyala.
+2. Öğretmenin robot_fleet.sql dosyasını yükleme yönergesini uygula ve sorguları gerçekten çalıştır.
+3. SQL yorumlarını ve rapordaki fan-out değerlerini gerçek çıktılarla doğrula. Robot filosu verisi için raporda hesaplanan beklenen değerler: JOIN toplamı 700, tekil robot batarya toplamı 262. PostgreSQL çıktısı farklıysa sebebini araştırıp raporu düzelt.
+4. README-veri-modeli-ekle.md dosyasının tamamını README.md dosyasına ekleme; içeriğini README.md içindeki "Veri Modeli" bölümüne aktar veya ilgili bölümü bununla değiştir.
+5. Raporu öğretmenin verdiği templates/odev-rapor-sablonu.md ile karşılaştırıp gerekli üst bilgileri ve beyanı kontrol et.
+6. GitHub'da `odev-02` branch oluştur, değişiklikleri en az 3 commit olarak gönder ve `gizemturker` reviewer olacak şekilde PR aç.
+7. Bu paket öğretmenin hesabında PR açmaz ve GitHub'a otomatik yükleme yapmaz.
